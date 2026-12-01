@@ -1,0 +1,6 @@
+Interface                   PHY   Protocol  InUti OutUti   inErrors  outErrors
+Eth-Trunk1                  up    up         0%     0%          0          0
+XGigabitEthernet1/0/1       up    up         0%     0%          0          0
+XGigabitEthernet1/0/2       up    up         0%     0%          0          0
+XGigabitEthernet2/0/1       up    up         0%     0%          0          0
+XGigabitEthernet2/0/2       up    up         0%     0%          0          0

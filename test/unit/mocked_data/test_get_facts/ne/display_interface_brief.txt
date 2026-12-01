@@ -1,0 +1,4 @@
+Interface                   PHY   Protocol  InUti OutUti   inErrors  outErrors
+Eth-Trunk16                 up    up         0%     0%          0          0
+GigabitEthernet0/2/1        up    up         0%     0%          0          0
+GigabitEthernet0/2/2        up    up         0%     0%          0          0

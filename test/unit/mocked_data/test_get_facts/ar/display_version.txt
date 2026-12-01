@@ -1,0 +1,22 @@
+Huawei Versatile Routing Platform Software
+VRP (R) software, Version 5.170 (AR6120 V300R019C10SPC300)
+Copyright (C) 2011-2020 HUAWEI TECH CO., LTD
+Huawei AR6120 Router uptime is 0 week, 5 days, 22 hours, 14 minutes
+BKP 0 version information:
+1. PCB      Version  : AR01BAC1B VER.B
+2. If Supporting PoE : No
+3. Board    Type     : AR6120
+4. MPU Slot Quantity : 1
+5. LPU Slot Quantity : 2
+
+MPU 0(Master) : uptime is 0 week, 5 days, 22 hours, 13 minutes
+SDRAM Memory Size    : 2048    M bytes
+Flash 0 Memory Size  : 1024    M bytes
+Flash 1 Memory Size  : 32      M bytes
+MPU version information :
+1. PCB      Version  : AR-SRU6120 VER.B
+2. MAB      Version  : 0
+3. Board    Type     : AR6120
+4. CPLD0    Version  : 107
+5. BootROM  Version  : 1
+6. Mcu      Version  : 0

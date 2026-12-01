@@ -1,0 +1,32 @@
+{
+  "uptime": 35035740.0,
+  "vendor": "Huawei",
+  "os_version": "V800R021C10SPC600",
+  "serial_number": "2102550AFWP0H6000080, 2102550AFWP0H6000080",
+  "model": "NE40E-X8A",
+  "hostname": "HUAWEI_LAB_PE_1",
+  "fqdn": "Unknown",
+  "interface_list": [
+    "Eth-Trunk10",
+    "Eth-Trunk10.25",
+    "GigabitEthernet0/0/0",
+    "GigabitEthernet1/0/0(10G)",
+    "GigabitEthernet1/0/1(10G)",
+    "GigabitEthernet1/0/1.50(10G)",
+    "GigabitEthernet1/0/2(10G)",
+    "GigabitEthernet1/0/3(10G)",
+    "GigabitEthernet1/0/4(10G)",
+    "GigabitEthernet1/1/0(10G)",
+    "GigabitEthernet1/1/1(10G)",
+    "GigabitEthernet1/1/2(10G)",
+    "GigabitEthernet1/1/3(10G)",
+    "GigabitEthernet1/1/4(10G)",
+    "LoopBack0",
+    "LoopBack1",
+    "LoopBack69",
+    "LoopBack2147483647",
+    "NULL0",
+    "Virtual-Template0",
+    "Vlanif322"
+  ]
+}

@@ -1,0 +1,53 @@
+Dialer1 current state : UP
+Line protocol current state : UP (spoofing)
+Description:HUAWEI, AR Series, Dialer1 Interface
+Route Port,The Maximum Transmit Unit is 1492, Hold timer is 10(sec)
+Internet Address is negotiated, 192.0.2.10/32
+Link layer protocol is PPP
+LCP initial
+Physical is Dialer
+Current system time: 2020-01-01 00:00:00+00:00
+    Input bandwidth utilization  : --
+    Output bandwidth utilization : --
+Bound to Dialer1:0:
+Dialer1:0 current state : UP ,
+Line protocol current state : UP
+
+Link layer protocol is PPP
+LCP opened, IPCP opened
+Packets statistics:
+  Input packets:0,  0 bytes
+  Output packets:0, 0 bytes
+  FCS error packets:0
+  Address error packets:0
+  Control field control error packets:0
+
+
+Eth-Trunk0 current state : UP
+Line protocol current state : UP
+Last line protocol up time : 2020-01-01 00:00:00 UTC+00:00
+Description:HUAWEI, AR Series, Eth-Trunk0 Interface
+Route Port,Hash arithmetic : According to SIP-XOR-DIP,Maximal BW: 2G, Current BW: 2G, The Maximum Transmit Unit is 1500
+Internet Address is 192.0.2.11/32
+IP Sending Frames' Format is PKTFMT_ETHNT_2, Hardware address is 0000-5e00-5301
+Current system time: 2020-01-01 00:00:00+00:00
+Input: 522053 packets, 71280556 bytes
+  Unicast:             453827,  Multicast:            68224
+  Broadcast:                2,  Discard:                  0
+  Total Error:              0
+
+Output: 532539 packets, 79769992 bytes
+  Unicast:             464316,  Multicast:            68222
+  Broadcast:                1,  Discard:                  0
+  Total Error:              0
+
+    Input bandwidth utilization  :    0%
+    Output bandwidth utilization :    0%
+-----------------------------------------------------
+PortName                      Status      Weight
+-----------------------------------------------------
+GigabitEthernet0/0/0          UP          1
+GigabitEthernet0/0/1          UP          1
+-----------------------------------------------------
+The Number of Ports in Trunk : 2
+The Number of UP Ports in Trunk : 2

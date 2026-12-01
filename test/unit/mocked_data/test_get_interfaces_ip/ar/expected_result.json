@@ -1,0 +1,16 @@
+{
+  "Dialer1": {
+    "ipv4": {
+      "192.0.2.10": {
+        "prefix_length": 32
+      }
+    }
+  },
+  "Eth-Trunk0": {
+    "ipv4": {
+      "192.0.2.11": {
+        "prefix_length": 32
+      }
+    }
+  }
+}

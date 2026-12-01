@@ -1,0 +1,5 @@
+Vlanif1 current state : UP
+Line protocol current state : UP
+The Maximum Transmit Unit : 1500 bytes
+Internet Address is allocated by DHCP, 198.51.100.10/24
+Broadcast address : 198.51.100.255

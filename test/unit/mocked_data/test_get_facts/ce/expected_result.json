@@ -1,0 +1,16 @@
+{
+  "uptime": 18331620.0,
+  "vendor": "Huawei",
+  "os_version": "V200R019C10SPC500",
+  "serial_number": "FAKE0000000000000003, FAKE0000000000000004",
+  "model": "S5735-L24P4X-A",
+  "hostname": "ce_test",
+  "fqdn": "Unknown",
+  "interface_list": [
+    "Eth-Trunk1",
+    "XGigabitEthernet1/0/1",
+    "XGigabitEthernet1/0/2",
+    "XGigabitEthernet2/0/1",
+    "XGigabitEthernet2/0/2"
+  ]
+}

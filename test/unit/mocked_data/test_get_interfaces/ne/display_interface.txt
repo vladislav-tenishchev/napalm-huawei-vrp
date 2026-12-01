@@ -1,0 +1,28 @@
+Eth-Trunk16 current state : UP (ifindex: 41)
+Line protocol current state : UP
+Last line protocol up time : 2020-01-01 00:00:00+00:00
+Link quality grade : GOOD
+Description: TEST
+Switch Port, TPID : 8100(Hex), Hash arithmetic : According to flow,Maximal BW: 20Gbps, Current BW: 20Gbps, The Maximum Transmit Unit(L3) is 1500 bytes
+Internet protocol processing : disabled
+IP Sending Frames' Format is PKTFMT_ETHNT_2, Hardware address is 0000-5e00-5302
+Current system time: 2020-01-01 00:00:00+00:00
+Physical is ETH_TRUNK
+    Last 300 seconds input rate 92408 bits/sec, 81 packets/sec
+    Last 300 seconds output rate 534123 bits/sec, 364 packets/sec
+    Input: 8213765705 packets,3076368987391 bytes
+           7949939018 unicast,216759572 broadcast,47067115 multicast
+           0 errors,0 drops
+    Output:17026250578 packets,4750689844328 bytes
+           16732138261 unicast,145435417 broadcast,148676900 multicast
+           0 errors,0 drops
+    Last 300 seconds input utility rate:  0.01%
+    Last 300 seconds output utility rate: 0.01%
+----------------------------------------------------------
+PortName                      Status              Weight
+----------------------------------------------------------
+GigabitEthernet0/2/1          UP                  1
+GigabitEthernet0/2/2          UP                  1
+----------------------------------------------------------
+The Number of Ports in Trunk : 2
+The Number of UP Ports in Trunk : 2

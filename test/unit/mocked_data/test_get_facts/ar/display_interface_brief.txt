@@ -1,0 +1,5 @@
+Interface                   PHY   Protocol  InUti OutUti   inErrors  outErrors
+Dialer1                     up    up         --     --          0          0
+Eth-Trunk0                  up    up         0%     0%          0          0
+GigabitEthernet0/0/0        up    up         0%     0%          0          0
+GigabitEthernet0/0/1        up    up         0%     0%          0          0

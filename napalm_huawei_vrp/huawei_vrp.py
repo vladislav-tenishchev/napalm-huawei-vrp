@@ -244,11 +244,14 @@ class VRPDriver(NetworkDriver):
                 if "Router" in model:
                     model = re.split(" ", model)[0]
 
-        # get serial_number,due to the stack have multiple SN, so show it in a list
-        # 由于堆叠设备会有多少个SN，所以这里用列表展示
-        serial_number = []
+        # get serial_number, stacked devices report one ESN per member;
+        # join them into a single string to comply with the NAPALM FactsDict model
+        serial_numbers = []
         for line in show_esn.splitlines():
-            serial_number.append(re.split(":", line)[1].lstrip().rstrip())
+            if ":" in line:
+                serial_numbers.append(line.split(":", 1)[1].strip())
+        if serial_numbers:
+            serial_number = ", ".join(serial_numbers)
 
         if "sysname " in show_hostname:
             _, hostname = show_hostname.split("sysname ")
@@ -267,7 +270,7 @@ class VRPDriver(NetworkDriver):
                 interface_list.append(interface_info[0])
 
         return {
-            "uptime": int(uptime),
+            "uptime": float(uptime),
             "vendor": vendor,
             "os_version": os_version,
             "serial_number": serial_number,
@@ -620,6 +623,7 @@ class VRPDriver(NetworkDriver):
         re_description = r"Description:(?:(?:)|(?P<description>.*))\n"
         re_speed_eth_ce = r"Current BW : +(?P<speed>\d+)"
         re_speed_eth_ar = r"Current BW: +(?P<speed>\d+)"
+        re_internal_dialer = r"Dialer\d+:\d+"
         re_mtu = r"Maximum Transmit Unit(?:(?:\(L3\))|(?:)) is (?P<int_mtu>\d+)"
 
         new_interfaces = self._separate_section(separator, output)
@@ -632,7 +636,8 @@ class VRPDriver(NetworkDriver):
                 msg = "Unexpected interface format: {}".format(interface)
                 raise ValueError(msg)
             intf_name = match_intf.group("intf_name")
-            if intf_name == "Dialer1:0":
+            # DialerX:Y are internal dialer states, not real interfaces
+            if re.fullmatch(re_internal_dialer, intf_name):
                 continue
             intf_state = match_intf.group("intf_state")
             is_enabled = bool("up" in intf_state.lower())

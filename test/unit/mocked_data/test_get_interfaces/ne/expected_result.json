@@ -1,0 +1,11 @@
+{
+  "Eth-Trunk16": {
+    "is_up": true,
+    "is_enabled": true,
+    "description": "TEST",
+    "last_flapped": -1.0,
+    "mtu": 1500,
+    "speed": 20000.0,
+    "mac_address": "00:00:5E:00:53:02"
+  }
+}

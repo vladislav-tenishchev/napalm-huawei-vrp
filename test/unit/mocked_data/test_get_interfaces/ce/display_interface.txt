@@ -1,0 +1,44 @@
+Eth-Trunk1 current state : UP
+Line protocol current state : UP
+Description: test
+Switch Port, Link-type : trunk(configured),
+PVID :    1, Hash arithmetic : According to SIP-XOR-DIP,Maximal BW: 40G, Current BW: 40G, The Maximum Frame Length is 9216
+IP Sending Frames' Format is PKTFMT_ETHNT_2, Hardware address is 0000-5e00-5303
+Current system time: 2020-01-01 00:00:00+00:00
+Last 300 seconds input rate 10095336 bits/sec, 2842 packets/sec
+Last 300 seconds output rate 19046072 bits/sec, 3153 packets/sec
+Input:  45725549263 packets, 18675306444050 bytes
+  Unicast:                45218619224,  Multicast:                   360308687
+  Broadcast:                146621352,  Jumbo:                      4047401835
+  Discard:                          0,  Pause:                               0
+  Frames:                           0
+
+  Total Error:                      0
+  CRC:                              0,  Giants:                              0
+  Jabbers:                          0,  Fragments:                           0
+  Runts:                            0,  DropEvents:                          0
+  Alignments:                       0,  Symbols:                             0
+  Ignoreds:                         0
+
+Output:  57184855131 packets, 49785424077232 bytes
+  Unicast:                56874844003,  Multicast:                    11354124
+  Broadcast:                298657004,  Jumbo:                     12239746725
+  Discard:                          0,  Pause:                               0
+
+  Total Error:                      0
+  Collisions:                       0,  ExcessiveCollisions:                 0
+  Late Collisions:                  0,  Deferreds:                           0
+  Buffers Purged:                   0
+
+    Input bandwidth utilization  : 0.03%
+    Output bandwidth utilization : 0.05%
+-----------------------------------------------------
+PortName                      Status      Weight
+-----------------------------------------------------
+XGigabitEthernet1/0/1         UP          1
+XGigabitEthernet1/0/2         UP          1
+XGigabitEthernet2/0/1         UP          1
+XGigabitEthernet2/0/2         UP          1
+-----------------------------------------------------
+The Number of Ports in Trunk : 4
+The Number of UP Ports in Trunk : 4

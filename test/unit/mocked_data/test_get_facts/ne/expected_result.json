@@ -1,0 +1,14 @@
+{
+  "uptime": 73774080.0,
+  "vendor": "Huawei",
+  "os_version": "V800R014C00SPC300",
+  "serial_number": "FAKE0000000000000002",
+  "model": "NetEngine 8000 M1A",
+  "hostname": "ne_test",
+  "fqdn": "Unknown",
+  "interface_list": [
+    "Eth-Trunk16",
+    "GigabitEthernet0/2/1",
+    "GigabitEthernet0/2/2"
+  ]
+}

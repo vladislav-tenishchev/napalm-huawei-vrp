@@ -1,0 +1,15 @@
+{
+  "uptime": 512040.0,
+  "vendor": "Huawei",
+  "os_version": "V300R019C10SPC300",
+  "serial_number": "FAKE0000000000000001",
+  "model": "AR6120",
+  "hostname": "ar_test",
+  "fqdn": "Unknown",
+  "interface_list": [
+    "Dialer1",
+    "Eth-Trunk0",
+    "GigabitEthernet0/0/0",
+    "GigabitEthernet0/0/1"
+  ]
+}

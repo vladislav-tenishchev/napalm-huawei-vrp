@@ -1,0 +1,23 @@
+Huawei Versatile Routing Platform Software
+VRP (R) software, Version 8.191 (NetEngine 8000 M1A V800R014C00SPC300)
+Copyright (C) 2012-2020 Huawei Technologies Co., Ltd.
+HUAWEI NetEngine 8000 M1A uptime is 853 days, 20 hours, 48 minutes
+
+NetEngine 8000 M1A version information:
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+CXP version information:
+
+CXP (Master) 2  : uptime is 853 days, 20 hours, 47 minutes
+  StartupTime   2020/01/01   00:00:00
+  SDRAM Memory Size   : 4096M bytes
+  FLASH Memory Size   : 64M bytes
+  CFCARD Memory Size  : 1600M bytes
+  CR8PM1ABAS3 version information
+  PCB         Version : CR81IPU160BS REV B
+  EPLD1       Version : V120
+  EPLD2       Version : V120
+  FPGA        Version : V120
+  PE          Version : 000
+  BootROM     Version : 08.66
+  BootLoad    Version : 08.66
+  Software    Version : Version 8.191 RELEASE 0001
