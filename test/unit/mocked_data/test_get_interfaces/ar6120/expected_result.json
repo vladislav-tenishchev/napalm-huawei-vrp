@@ -16,5 +16,14 @@
     "mtu": 1500,
     "speed": 2000.0,
     "mac_address": "00:00:5E:00:53:01"
+  },
+  "Dialer2": {
+    "is_up": true,
+    "is_enabled": true,
+    "description": "HUAWEI, AR Series, Dialer2 Interface",
+    "last_flapped": -1.0,
+    "mtu": 1492,
+    "speed": -1.0,
+    "mac_address": ""
   }
 }
